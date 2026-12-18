@@ -6,7 +6,11 @@ import java.util.Queue;
 public class NoOfProviences {
     static Queue<Integer> queue = new LinkedList<>();
     public static void main(String[] args) {
-        int[][] isConnected = new int[][]{{1, 1, 0}, {1, 1, 0}, {0, 0, 1}};
+        int[][] isConnected = new int[][]{
+                {1, 1, 0},
+                {1, 1, 0},
+                {0, 0, 1}
+        };
         int result = findCircleNum(isConnected);
         System.out.println(result);
     }
