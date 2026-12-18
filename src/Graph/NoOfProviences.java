@@ -34,7 +34,6 @@ public class NoOfProviences {
             int node = queue.poll();
             for(int j=0; j< isConnected.length; j++){
                 if(isConnected[node][j] == 1 && !visited[j]){
-                    visited[j] = true;
                     bfs(isConnected,visited,j);
                 }
             }
